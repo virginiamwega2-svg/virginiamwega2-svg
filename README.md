@@ -1,116 +1,187 @@
-Hi, I'm Virginia 
+# Hi, I'm Virginia Mwega 👋
 
-### AI Developer Documentation · Developer Experience (DevEx) · APIs, SDKs & LLM Integrations
+### AI Developer Experience Engineer
 
-I build software and create practical documentation that helps developers understand, integrate, and troubleshoot developer-facing technologies.
+**AI APIs & SDKs · LLM Evaluation & Observability · OpenTelemetry · Developer Documentation**
 
-My work brings together **software engineering, technical writing, and developer experience**. I focus on making APIs easier to adopt, SDK integrations easier to implement, and technical workflows easier to understand through clear instructions, working examples, thoughtful error handling, and reliable testing.
+I work at the intersection of **AI engineering, software development, and Developer Experience (DevEx)**.
 
-I believe great documentation should do more than explain how a system works. It should help developers use it successfully and make progress independently.
+I build and document developer-facing technologies, explore ways to evaluate and improve the reliability of AI-powered systems, and create practical resources that help developers integrate, understand, and troubleshoot technical tools.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?logo=linkedin\&logoColor=white)](https://www.linkedin.com/in/virginia-mwega-196309313/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Explore-1A7F37?logo=vercel\&logoColor=white)](https://virginia-mwega.vercel.app/)
-[![Technical Writing](https://img.shields.io/badge/Technical_Writing-Read-7C3AED?logo=hashnode\&logoColor=white)](https://virginiamwega-com.vercel.app/)
+My approach combines hands-on engineering with clear technical communication: building working examples, testing real workflows, documenting implementation decisions, and identifying friction in the developer journey.
+
+I believe great developer experience goes beyond good documentation. It brings together reliable software, understandable interfaces, useful examples, actionable errors, and workflows developers can trust.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/virginiamwega/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Explore-1A7F37?logo=vercel&logoColor=white)](https://virginia-mwega.vercel.app/)
+[![Technical Writing](https://img.shields.io/badge/Technical_Writing-Read-7C3AED?logo=hashnode&logoColor=white)](https://virginiamwega-com.vercel.app/)
 
 ---
 
-##  What I Do
+## What I Work On
 
-* **AI API & SDK Documentation** — QuickStarts, setup guides, authentication, integration examples, and troubleshooting
-* **Developer Experience (DevEx)** — identifying friction in onboarding, setup, error handling, and developer workflows
-* **Technical Writing** — creating clear, task-oriented guides grounded in practical implementation
-* **API Testing & Reliability** — validating requests, testing success and failure scenarios, and improving error responses
-* **Docs-as-Code** — maintaining version-controlled documentation and integrating quality checks into development workflows
-* **Developer Education & Advocacy** — translating technical concepts into practical explanations, tutorials, and examples
+- **AI Developer Experience** — improving how developers discover, integrate, configure, and troubleshoot AI technologies.
+- **AI APIs & SDKs** — building integration examples, exploring API workflows, and documenting practical implementation patterns.
+- **LLM Evaluation & Reliability** — developing evaluation approaches for AI responses, testing system behaviour, and examining correctness, consistency, and evidence.
+- **LLM Observability** — exploring traces, metrics, instrumentation, and visibility into AI-powered application workflows.
+- **OpenTelemetry** — applying observability concepts to application instrumentation and understanding how telemetry supports debugging.
+- **Developer Documentation** — writing QuickStarts, API guides, troubleshooting resources, and implementation tutorials grounded in working code.
 
-##  Featured Projects
+## Featured Projects
 
-### 01 · [OpenAI SDK Documentation Practice](https://github.com/virginiamwega2-svg/openai-sdk-docs-practice)
+### 01. [AI Customer Support Response Evaluator](https://github.com/virginiamwega2-svg/ai-customer-support-evaluator)
 
-**Making AI SDK workflows easier to understand, run, and troubleshoot.**
+**Making AI customer-support responses measurable, testable, and more reliable.**
 
-A hands-on project exploring how SDK integration, CLI workflows, input validation, automated testing, and technical documentation work together to improve the developer experience.
+An engineering project exploring how AI-generated customer-support responses can be evaluated against verified context and explicit quality criteria.
 
-* SDK setup and QuickStart documentation
-* Input validation and actionable error handling
-* Automated tests covering successful and invalid inputs
-* GitHub Actions CI for repeatable test execution
-* Practical setup and troubleshooting guidance
+The project focuses on building a structured evaluation approach that distinguishes verifiable claims from qualitative response quality.
 
-**Focus:** AI integration documentation, developer onboarding, and test-backed implementation examples.
+Areas of focus:
+- Deterministic evaluation of verifiable customer-support claims.
+- Refund and payout accuracy, including conflicting dates and unsupported promises.
+- Scenario-based test data and benchmark development.
+- Evidence-based evaluation rather than relying on plausible-sounding responses.
+- Exploring evaluation reliability, consistency, and explainability.
 
-### 02 · [AI Developer Experience Lab](https://github.com/virginiamwega2-svg/ai-developer-experience-lab)
+**Focus:** AI evaluation, test engineering, evidence engineering, and response reliability.
+
+### 02. [OpenAI SDK Documentation Practice](https://github.com/virginiamwega2-svg/openai-sdk-docs-practice)
+
+**Improving the developer experience of working with AI APIs and SDKs.**
+
+A practical project using the OpenAI JavaScript SDK and Responses API to explore how implementation, documentation, testing, observability, and evaluation fit together.
+
+Areas of focus:
+- SDK setup, QuickStarts, API guidance, and troubleshooting.
+- Input validation and actionable error handling.
+- Automated tests and repeatable CI workflows.
+- Application-level OpenTelemetry instrumentation and metrics.
+- Token usage, streaming performance, and privacy-conscious telemetry.
+- Simulated and optional live pairwise evaluation workflows.
+
+**Focus:** AI API documentation, SDK integration, developer onboarding, observability, and evaluation.
+
+### 03. [AI Developer Experience Lab](https://github.com/virginiamwega2-svg/ai-developer-experience-lab)
 
 **Build it. Test it. Find the friction. Improve the journey.**
 
-An Express and TypeScript API project focused on understanding the developer experience behind a working API—from first-time setup and successful requests to validation failures and troubleshooting.
+An Express and TypeScript API project examining the developer experience behind a working API, from initial setup and successful requests to validation failures and troubleshooting.
 
-* REST API development with request validation
-* Automated tests covering successful and invalid requests
-* Developer experience audits and troubleshooting documentation
-* Practical setup instructions and API examples
-* Documentation improvements informed by hands-on testing
+Areas of focus:
+- REST API development with TypeScript and Zod validation.
+- Automated tests for successful and invalid requests.
+- OpenAPI documentation and API specification validation.
+- Developer experience audits and troubleshooting guides.
+- GitHub Actions and repeatable development workflows.
+- Practical documentation informed by hands-on implementation.
 
-**Focus:** API usability, technical documentation, testing, and reducing friction across the developer journey.
+**Focus:** API usability, developer onboarding, testing, and documentation quality.
 
-### 03 · [FamNest](https://famnest-iota.vercel.app/)
+### Additional Project
 
-**Building useful software for real-world needs.**
+**[FamNest](https://famnest-iota.vercel.app/)** — A full-stack family wellness and organization application demonstrating product development and application engineering with Next.js, React, and TypeScript.
 
-An AI-powered family wellness and organization application demonstrating full-stack engineering, product development, and practical AI application experience.
-
-* Built with Next.js, React, and TypeScript
-* Application development and AI integration
-* Full-stack implementation and product-focused problem solving
-* [Explore the source code](https://github.com/virginiamwega2-svg/Famnest)
-
-**Focus:** Full-stack engineering, application development, and building software around real user needs.
+[Explore the source code](https://github.com/virginiamwega2-svg/Famnest)
 
 ---
 
-##  Technologies & Tools
+## Open Source Contributions
 
-**Languages:** TypeScript, JavaScript, Python
+I contribute to open-source projects through documentation improvements, developer-facing examples, and application-level engineering.
 
-**Web & Backend:** React, Next.js, Node.js, Express
+### [answerLoops — Fix GitHub ticket message Markdown rendering](https://github.com/answerLoops/answerLoops/pull/628)
 
-**APIs & AI:** REST APIs, OpenAI SDKs, LLM APIs, AI application integrations
+Improved how GitHub ticket messages are rendered in the application.
 
-**Testing & Automation:** Vitest, Supertest, GitHub Actions, automated API testing
+- Added Markdown and GitHub Flavored Markdown rendering.
+- Preserved plain-text rendering for other communication channels.
+- Addressed safe handling of links, images, and raw HTML.
+- Maintained attachment support and added focused tests.
 
-**Documentation & DevEx:** Markdown, QuickStarts, API guides, integration tutorials, troubleshooting, docs-as-code
+### [FiscalLM — Add Vercel AI SDK usage example](https://github.com/magna56/fiscallm/pull/25)
 
-**Developer Workflow:** Git, GitHub, CI/CD, reproducible development environments
+Added a practical Vercel AI SDK integration example for developers.
 
-##  Community & Open Source
+- Demonstrated `generateText` and `streamText` in a Next.js App Router application.
+- Integrated usage tracking with `meter.track(...)`.
+- Included background reporting with `waitUntil`.
+- Documented dependencies, environment variables, and example requests.
 
-I believe better developer experiences emerge through collaboration, knowledge sharing, and listening to the people who use developer tools.
+*Note: The PR disclosed that local type-checking and test execution could not be completed in the Windows environment.*
 
-My interests include:
+### [answerLoops — Style documentation sidebar actions](https://github.com/answerLoops/answerLoops/pull/549)
 
-* **Open-source contributions** — improving documentation, code examples, onboarding guides, and developer workflows
-* **Developer communities** — sharing practical knowledge, learning from developer feedback, and helping others navigate technical challenges
-* **Technical education** — creating tutorials and making complex concepts more approachable
-* **Developer advocacy** — connecting engineering, documentation, and community insights to improve how developers discover and adopt technology
+Improved the documentation sidebar's Log in and Start trial actions.
 
-##  Writing & Technical Communication
+- Refined primary and secondary button styling.
+- Reused existing documentation theme variables.
+- Improved interaction states and responsive behaviour.
+- Added focused tests for the documentation layout.
 
-I share practical insights from building software, testing documentation, exploring AI integrations, and improving the developer journey.
+**Open-source interests:** developer documentation, AI integrations, developer tooling, usability, and reliable software.
 
-* [Portfolio Website](https://virginia-mwega.vercel.app/)
-* [Technical Writing Portfolio](https://virginiamwega-com.vercel.app/)
-* [Medium](https://medium.com/@virginia-mwega2)
-* [Hashnode](https://hashnode.com/@veemwega)
-* [LinkedIn](https://www.linkedin.com/in/virginia-mwega-196309313/)
+---
 
-##  My Approach to Developer Experience
+## Technologies & Tools
 
-I approach developer experience as an end-to-end engineering discipline.
+**Languages**
 
-**Build → Understand → Document → Test → Troubleshoot → Improve → Verify**
+TypeScript · JavaScript · Python
 
-From API onboarding and SDK integrations to AI developer tooling, technical education, and open-source collaboration, my focus is on making complex workflows more approachable, practical, and reliable.
+**Web & Backend**
 
-I bring together engineering, documentation, and developer-focused thinking to turn technical complexity into a better developer experience.
+Node.js · Express · React · Next.js
 
- [Let's connect on LinkedIn](https://www.linkedin.com/in/virginia-mwega-196309313/)
+**AI & APIs**
+
+OpenAI JavaScript SDK · Responses API · LLM APIs · REST APIs · Vercel AI SDK
+
+**Evaluation & Reliability**
+
+Deterministic evaluation · Scenario-based testing · Benchmarking · Pairwise evaluation · Evidence-based validation
+
+**Observability**
+
+OpenTelemetry · Application instrumentation · Traces · Metrics · Token usage monitoring
+
+**Testing & Automation**
+
+Vitest · Supertest · Automated API testing · GitHub Actions · CI workflows
+
+**Documentation & Developer Experience**
+
+Markdown · QuickStarts · API references · Integration examples · Troubleshooting guides · OpenAPI · Docs-as-code
+
+**Developer Workflow**
+
+Git · GitHub · CI/CD · Reproducible development workflows
+
+---
+
+## Writing & Technical Communication
+
+I write about practical engineering topics, including AI integrations, developer experience, API documentation, evaluation, observability, and lessons from building and contributing to software.
+
+- [Technical Writing Portfolio](https://virginiamwega-com.vercel.app/)
+- [Medium](https://medium.com/@virginia-mwega2)
+- [Hashnode](https://hashnode.com/@veemwega)
+- [Portfolio Website](https://virginia-mwega.vercel.app/)
+
+---
+
+## My Approach to Developer Experience
+
+I see Developer Experience as an engineering discipline that connects the quality of a technology with the experience of the people building with it.
+
+My approach:
+
+**Build → Test → Understand → Document → Observe → Evaluate → Improve**
+
+Whether I am working on an AI SDK integration, evaluating an AI-powered workflow, improving observability, writing technical documentation, or contributing to open source, I care about making technical systems easier to understand, more reliable to use, and better for developers.
+
+## Let's Connect
+
+I'm interested in opportunities and collaborations around **AI Developer Experience, AI Developer Documentation, Developer Relations, AI APIs & SDKs, LLM Evaluation, and Observability**.
+
+[Connect with me on LinkedIn](https://www.linkedin.com/in/virginiamwega/) · [Explore my portfolio](https://virginia-mwega.vercel.app/)
