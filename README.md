@@ -2,15 +2,15 @@
 
 ### AI Developer Experience Engineer
 
-**AI APIs & SDKs · LLM Evaluation & Observability · OpenTelemetry · Developer Documentation**
+**AI APIs & SDKs · LLM Evaluation & Reliability · LLM Observability · OpenTelemetry · Developer Documentation**
 
 I work at the intersection of **AI engineering, software development, and Developer Experience (DevEx)**.
 
-I build and document developer-facing technologies, explore ways to evaluate and improve the reliability of AI-powered systems, and create practical resources that help developers integrate, understand, and troubleshoot technical tools.
+I build developer-facing applications and AI integrations, explore practical approaches to evaluating and improving AI system reliability, and create technical documentation that helps developers understand, integrate, test, and troubleshoot complex technologies.
 
-My approach combines hands-on engineering with clear technical communication: building working examples, testing real workflows, documenting implementation decisions, and identifying friction in the developer journey.
+My work combines hands-on engineering with technical communication: building working examples, validating implementation workflows, documenting engineering decisions, and identifying friction throughout the developer journey.
 
-I believe great developer experience goes beyond good documentation. It brings together reliable software, understandable interfaces, useful examples, actionable errors, and workflows developers can trust.
+I believe great Developer Experience is more than good documentation. It brings together reliable software, intuitive interfaces, practical examples, actionable errors, and well-designed workflows that developers can understand and trust.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/virginiamwega/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-Explore-1A7F37?logo=vercel&logoColor=white)](https://virginia-mwega.vercel.app/)
@@ -21,38 +21,40 @@ I believe great developer experience goes beyond good documentation. It brings t
 ## What I Work On
 
 - **AI Developer Experience** — improving how developers discover, integrate, configure, and troubleshoot AI technologies.
-- **AI APIs & SDKs** — building integration examples, exploring API workflows, and documenting practical implementation patterns.
-- **LLM Evaluation & Reliability** — developing evaluation approaches for AI responses, testing system behaviour, and examining correctness, consistency, and evidence.
-- **LLM Observability** — exploring traces, metrics, instrumentation, and visibility into AI-powered application workflows.
-- **OpenTelemetry** — applying observability concepts to application instrumentation and understanding how telemetry supports debugging.
-- **Developer Documentation** — writing QuickStarts, API guides, troubleshooting resources, and implementation tutorials grounded in working code.
+- **AI APIs & SDKs** — building practical integrations and documenting API workflows, implementation patterns, and common challenges.
+- **LLM Evaluation & Reliability** — designing evaluation approaches, testing AI system behaviour, and assessing correctness, consistency, and evidence.
+- **LLM Observability** — exploring traces, metrics, instrumentation, and visibility across AI-powered application workflows.
+- **OpenTelemetry** — applying instrumentation and telemetry concepts to application monitoring, debugging, and observability.
+- **Developer Documentation** — creating QuickStarts, API references, integration guides, troubleshooting resources, and tutorials grounded in working implementations.
+
+---
 
 ## Featured Projects
 
 ### 01. [AI Customer Support Response Evaluator](https://github.com/virginiamwega2-svg/ai-customer-support-evaluator)
 
-**Making AI customer-support responses measurable, testable, and more reliable.**
+**Making AI-generated customer-support responses measurable, testable, and more reliable.**
 
-An engineering project exploring how AI-generated customer-support responses can be evaluated against verified context and explicit quality criteria.
+An engineering project exploring how AI-generated customer-support responses can be evaluated against verified context, explicit expectations, and structured quality criteria.
 
-The project focuses on building a structured evaluation approach that distinguishes verifiable claims from qualitative response quality.
+The project focuses on distinguishing verifiable claims from qualitative response quality and building repeatable evaluation workflows.
 
-Areas of focus:
+**Engineering focus:**
 - Deterministic evaluation of verifiable customer-support claims.
 - Refund and payout accuracy, including conflicting dates and unsupported promises.
-- Scenario-based test data and benchmark development.
-- Evidence-based evaluation rather than relying on plausible-sounding responses.
-- Exploring evaluation reliability, consistency, and explainability.
+- Structured evaluation datasets and benchmark development.
+- Evidence-based validation rather than relying on plausible-sounding responses.
+- Evaluation reliability, consistency, and explainability.
 
-**Focus:** AI evaluation, test engineering, evidence engineering, and response reliability.
+**Focus:** AI evaluation, test engineering, evidence engineering, measurement, and response reliability.
 
 ### 02. [OpenAI SDK Documentation Practice](https://github.com/virginiamwega2-svg/openai-sdk-docs-practice)
 
-**Improving the developer experience of working with AI APIs and SDKs.**
+**Engineering better developer experiences for AI APIs and SDKs.**
 
-A practical project using the OpenAI JavaScript SDK and Responses API to explore how implementation, documentation, testing, observability, and evaluation fit together.
+A practical project using the OpenAI JavaScript SDK and Responses API to demonstrate how implementation, documentation, testing, observability, and evaluation work together.
 
-Areas of focus:
+**Engineering focus:**
 - SDK setup, QuickStarts, API guidance, and troubleshooting.
 - Input validation and actionable error handling.
 - Automated tests and repeatable CI workflows.
@@ -68,13 +70,13 @@ Areas of focus:
 
 An Express and TypeScript API project examining the developer experience behind a working API, from initial setup and successful requests to validation failures and troubleshooting.
 
-Areas of focus:
+**Engineering focus:**
 - REST API development with TypeScript and Zod validation.
-- Automated tests for successful and invalid requests.
+- Automated testing of successful and invalid requests.
 - OpenAPI documentation and API specification validation.
 - Developer experience audits and troubleshooting guides.
 - GitHub Actions and repeatable development workflows.
-- Practical documentation informed by hands-on implementation.
+- Practical documentation informed by implementation and testing.
 
 **Focus:** API usability, developer onboarding, testing, and documentation quality.
 
@@ -86,31 +88,33 @@ Areas of focus:
 
 ---
 
-## Open Source Contributions
+## Open-Source Contributions
 
-I contribute to open-source projects through documentation improvements, developer-facing examples, and application-level engineering.
+I contribute to open-source software through application-level engineering, AI integrations, developer experience improvements, and practical implementation examples.
 
-### [answerLoops — Fix GitHub ticket message Markdown rendering](https://github.com/answerLoops/answerLoops/pull/628)
+**Four merged external pull requests** across two open-source projects:
 
-Improved how GitHub ticket messages are rendered in the application.
+### [answerLoops — Fix GitHub Ticket Message Markdown Rendering](https://github.com/answerLoops/answerLoops/pull/628)
+
+Improved how GitHub ticket messages are rendered within the application.
 
 - Added Markdown and GitHub Flavored Markdown rendering.
 - Preserved plain-text rendering for other communication channels.
 - Addressed safe handling of links, images, and raw HTML.
-- Maintained attachment support and added focused tests.
+- Maintained attachment support and added focused regression tests.
 
-### [FiscalLM — Add Vercel AI SDK usage example](https://github.com/magna56/fiscallm/pull/25)
+### [FiscalLM — Add Vercel AI SDK Usage Example](https://github.com/magna56/fiscallm/pull/25)
 
-Added a practical Vercel AI SDK integration example for developers.
+Added a practical Vercel AI SDK integration example to demonstrate AI-powered application workflows.
 
 - Demonstrated `generateText` and `streamText` in a Next.js App Router application.
 - Integrated usage tracking with `meter.track(...)`.
 - Included background reporting with `waitUntil`.
 - Documented dependencies, environment variables, and example requests.
 
-*Note: The PR disclosed that local type-checking and test execution could not be completed in the Windows environment.*
+*The contribution disclosed that local type-checking and test execution could not be completed in the Windows environment.*
 
-### [answerLoops — Style documentation sidebar actions](https://github.com/answerLoops/answerLoops/pull/549)
+### [answerLoops — Style Documentation Sidebar Actions](https://github.com/answerLoops/answerLoops/pull/549)
 
 Improved the documentation sidebar's Log in and Start trial actions.
 
@@ -119,7 +123,16 @@ Improved the documentation sidebar's Log in and Start trial actions.
 - Improved interaction states and responsive behaviour.
 - Added focused tests for the documentation layout.
 
-**Open-source interests:** developer documentation, AI integrations, developer tooling, usability, and reliable software.
+### [answerLoops — Handle Non-JSON HTTP Error Responses in the Agent SDK](https://github.com/answerLoops/answerLoops/pull/714)
+
+Improved Agent SDK error handling so unsuccessful HTTP responses with non-JSON bodies are handled through the existing `AgentApiError` mechanism.
+
+- Handled malformed and empty HTTP error response bodies.
+- Preserved structured error details and error codes when valid JSON is returned.
+- Prevented JSON parsing failures from obscuring the original HTTP error.
+- Added regression tests covering different response body scenarios.
+
+**Open-source interests:** AI integrations, developer tooling, API usability, technical documentation, and reliable software.
 
 ---
 
@@ -129,7 +142,7 @@ Improved the documentation sidebar's Log in and Start trial actions.
 
 TypeScript · JavaScript · Python
 
-**Web & Backend**
+**Web & Backend Engineering**
 
 Node.js · Express · React · Next.js
 
@@ -139,29 +152,31 @@ OpenAI JavaScript SDK · Responses API · LLM APIs · REST APIs · Vercel AI SDK
 
 **Evaluation & Reliability**
 
-Deterministic evaluation · Scenario-based testing · Benchmarking · Pairwise evaluation · Evidence-based validation
+Deterministic Evaluation · Scenario-Based Testing · Benchmarking · Pairwise Evaluation · Evidence-Based Validation
 
 **Observability**
 
-OpenTelemetry · Application instrumentation · Traces · Metrics · Token usage monitoring
+OpenTelemetry · Application Instrumentation · Distributed Tracing Concepts · Metrics · Token Usage Monitoring
 
 **Testing & Automation**
 
-Vitest · Supertest · Automated API testing · GitHub Actions · CI workflows
+Vitest · Supertest · Automated API Testing · GitHub Actions · CI Workflows
 
 **Documentation & Developer Experience**
 
-Markdown · QuickStarts · API references · Integration examples · Troubleshooting guides · OpenAPI · Docs-as-code
+Markdown · QuickStarts · API References · Integration Examples · Troubleshooting Guides · OpenAPI · Docs-as-Code
 
 **Developer Workflow**
 
-Git · GitHub · CI/CD · Reproducible development workflows
+Git · GitHub · CI/CD · Reproducible Development Workflows
 
 ---
 
 ## Writing & Technical Communication
 
-I write about practical engineering topics, including AI integrations, developer experience, API documentation, evaluation, observability, and lessons from building and contributing to software.
+I write about practical engineering topics across AI integrations, Developer Experience, API documentation, LLM evaluation, observability, and open-source software.
+
+My writing connects engineering concepts with practical implementation, helping developers understand not just how technologies work, but how to use, test, and troubleshoot them.
 
 - [Technical Writing Portfolio](https://virginiamwega-com.vercel.app/)
 - [Medium](https://medium.com/@virginia-mwega2)
@@ -172,16 +187,20 @@ I write about practical engineering topics, including AI integrations, developer
 
 ## My Approach to Developer Experience
 
-I see Developer Experience as an engineering discipline that connects the quality of a technology with the experience of the people building with it.
+I see Developer Experience as an engineering discipline that connects the quality of a technology with the experience of the developers building with it.
 
-My approach:
+My approach brings together:
 
 **Build → Test → Understand → Document → Observe → Evaluate → Improve**
 
-Whether I am working on an AI SDK integration, evaluating an AI-powered workflow, improving observability, writing technical documentation, or contributing to open source, I care about making technical systems easier to understand, more reliable to use, and better for developers.
+Whether I am building an AI SDK integration, evaluating an AI-powered workflow, improving application observability, writing technical documentation, or contributing to open source, my goal is to make technical systems easier to understand, more reliable to use, and better for developers.
+
+---
 
 ## Let's Connect
 
-I'm interested in opportunities and collaborations around **AI Developer Experience, AI Developer Documentation, Developer Relations, AI APIs & SDKs, LLM Evaluation, and Observability**.
+I'm interested in opportunities and collaborations involving:
 
-[Connect with me on LinkedIn](https://www.linkedin.com/in/virginiamwega/) · [Explore my portfolio](https://virginia-mwega.vercel.app/)
+**AI Developer Experience · AI Developer Documentation · Developer Relations · AI APIs & SDKs · LLM Evaluation · LLM Observability**
+
+[LinkedIn](https://www.linkedin.com/in/virginiamwega/) · [Portfolio](https://virginia-mwega.vercel.app/) · [Technical Writing](https://virginiamwega-com.vercel.app/)
