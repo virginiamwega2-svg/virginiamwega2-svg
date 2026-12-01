@@ -92,16 +92,30 @@ An Express and TypeScript API project examining the developer experience behind 
 
 I contribute to open-source software through application-level engineering, AI integrations, developer experience improvements, and practical implementation examples.
 
-**Four merged external pull requests** across two open-source projects:
+**Five merged external pull requests** across two open-source projects:
 
-### [answerLoops — Fix GitHub Ticket Message Markdown Rendering](https://github.com/answerLoops/answerLoops/pull/628)
+### [answerLoops — Support Self-Hosted Chat Provider Defaults](https://github.com/answerLoops/answerLoops/pull/779)
 
-Improved how GitHub ticket messages are rendered within the application.
+Added server-wide defaults for self-hosted chat providers and models, extending configuration support across multiple AI providers.
 
-- Added Markdown and GitHub Flavored Markdown rendering.
-- Preserved plain-text rendering for other communication channels.
-- Addressed safe handling of links, images, and raw HTML.
-- Maintained attachment support and added focused regression tests.
+- Added support for OpenAI, Anthropic, Google Gemini, Groq, and Mistral provider defaults.
+- Preserved workspace-specific provider and API-key configuration precedence.
+- Added model configuration requirements for non-OpenAI providers.
+- Improved the Simulation model picker and AI settings experience.
+- Updated configuration examples, documentation, logging warnings, and tests.
+
+**Focus:** AI provider integrations, configuration workflows, developer experience, and reliable self-hosted deployments.
+
+### [answerLoops — Handle Non-JSON HTTP Error Responses in the Agent SDK](https://github.com/answerLoops/answerLoops/pull/714)
+
+Improved Agent SDK error handling so unsuccessful HTTP responses with non-JSON bodies are handled through the existing `AgentApiError` mechanism.
+
+- Handled malformed and empty HTTP error response bodies.
+- Preserved structured error details and error codes when valid JSON is returned.
+- Prevented JSON parsing failures from obscuring the original HTTP error.
+- Added regression tests covering different response body scenarios.
+
+**Focus:** SDK reliability, error handling, API usability, and regression testing.
 
 ### [FiscalLM — Add Vercel AI SDK Usage Example](https://github.com/magna56/fiscallm/pull/25)
 
@@ -114,6 +128,15 @@ Added a practical Vercel AI SDK integration example to demonstrate AI-powered ap
 
 *The contribution disclosed that local type-checking and test execution could not be completed in the Windows environment.*
 
+### [answerLoops — Fix GitHub Ticket Message Markdown Rendering](https://github.com/answerLoops/answerLoops/pull/628)
+
+Improved how GitHub ticket messages are rendered within the application.
+
+- Added Markdown and GitHub Flavored Markdown rendering.
+- Preserved plain-text rendering for other communication channels.
+- Addressed safe handling of links, images, and raw HTML.
+- Maintained attachment support and added focused regression tests.
+
 ### [answerLoops — Style Documentation Sidebar Actions](https://github.com/answerLoops/answerLoops/pull/549)
 
 Improved the documentation sidebar's Log in and Start trial actions.
@@ -122,15 +145,6 @@ Improved the documentation sidebar's Log in and Start trial actions.
 - Reused existing documentation theme variables.
 - Improved interaction states and responsive behaviour.
 - Added focused tests for the documentation layout.
-
-### [answerLoops — Handle Non-JSON HTTP Error Responses in the Agent SDK](https://github.com/answerLoops/answerLoops/pull/714)
-
-Improved Agent SDK error handling so unsuccessful HTTP responses with non-JSON bodies are handled through the existing `AgentApiError` mechanism.
-
-- Handled malformed and empty HTTP error response bodies.
-- Preserved structured error details and error codes when valid JSON is returned.
-- Prevented JSON parsing failures from obscuring the original HTTP error.
-- Added regression tests covering different response body scenarios.
 
 **Open-source interests:** AI integrations, developer tooling, API usability, technical documentation, and reliable software.
 
@@ -203,4 +217,4 @@ I'm interested in opportunities and collaborations involving:
 
 **AI Developer Experience · AI Developer Documentation · Developer Relations · AI APIs & SDKs · LLM Evaluation · LLM Observability**
 
-[LinkedIn](https://www.linkedin.com/in/virginiamwega/) · [Portfolio](https://virginia-mwega.vercel.app/) · [Technical Writing](https://virginiamwega-com.vercel.app/)
+[LinkedIn](https://www.linkedin.com/in/virginia-mwega/) · [Portfolio](https://virginia-mwega.vercel.app/) · [Technical Writing](https://virginia-mwega-com.vercel.app/)
